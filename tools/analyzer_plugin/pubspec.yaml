@@ -6,4 +6,6 @@ environment:
   sdk: '>=3.0.0 <4.0.0'
 
 dependencies:
-  architecture_linter: ^0.3.1
+  architecture_linter:
+    git:
+      url: https://github.com/ArAmM7/architecture_linter
